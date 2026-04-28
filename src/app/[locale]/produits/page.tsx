@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getProducts } from '@/lib/db';
@@ -79,7 +80,6 @@ function ProductCard({ product, locale }: { product: Product; locale: Locale }) 
           {/* Product image if available */}
           {product.hero_image && (
             <div className="absolute inset-0 flex items-center justify-center p-6">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={product.hero_image}
                 alt={title}

@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-img-element */
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { getPosts } from '@/lib/db';
@@ -82,7 +83,6 @@ function PostCard({ post, locale }: { post: any; locale: Locale }) {
         {/* Cover */}
         <div className="relative h-48 bg-brand-charcoal overflow-hidden flex-shrink-0">
           {post.cover_image ? (
-            /* eslint-disable-next-line @next/next/no-img-element */
             <img src={post.cover_image} alt={title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
           ) : (
             <div className="absolute inset-0 flex items-center justify-center zellige-divider">
